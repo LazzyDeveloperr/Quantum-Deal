@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .radial-vignette {
+    background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.8) 100%);
+  }
+}

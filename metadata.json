@@ -1,0 +1,6 @@
+{
+  "name": "Quantum Deal",
+  "description": "An immersive 3D card dealing animation built with React, Three.js, and GSAP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
